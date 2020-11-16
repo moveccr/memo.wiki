@@ -38,7 +38,7 @@ set backspace=eol
 とでも設定する。くわしくは https://vim-jp.org/vimdoc-ja/options.html#:fixdel
 
 ### スクリーンセーバーを止める
-* TBD
+* `~/.xsession` に `xset s off` をそれっぽいところに書く。
 
 ### コンソールに降りる
 * ログイン画面で `CTRL+R`
