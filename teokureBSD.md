@@ -41,4 +41,4 @@ set backspace=eol
 * `~/.xsession` に `xset s off` をそれっぽいところに書く。
 
 ### コンソールに降りる
-* ログイン画面で `CTRL+R`
+* ログイン画面で `CTRL+R` を連打する。
