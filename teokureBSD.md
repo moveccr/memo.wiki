@@ -2,7 +2,7 @@
 
 http://www.ceres.dti.ne.jp/tsutsui/netbsd/liveimage/
 
-についてのメモ。
+についてのメモ。インストール先は VirtualBox 6.1 。
 
 ### キーボード設定
 * `~/.xsession` 内の関係するコメントを外す。
@@ -42,3 +42,28 @@ set backspace=eol
 
 ### コンソールに降りる
 * ログイン画面で `CTRL+R` を連打する。
+
+### 画面の設定
+
+デフォルトでもうまく動くけど何故か描画がとても重たい(nono のスケジューラを表示させると X だけで 50% 消費する)ので変更してみる。
+
+1. VirtualBox の VM 設定でビデオを VMSVGA から VBoxVGA にする (VBoxSVGAでもいいみたい)
+1. `# pkgin in xf86-video-vboxvideo`
+1. `xorg.conf` の `Section "Device"` の中、 `Driver "vboxvideo"` に変更する。
+
+速度については改善して(nono 同条件で X が 5% ぐらい)映るが、なぜかマウスカーソルが真っ黒一色になり背景に埋もれて大変不便なことになる。
+
+そこで
+[カーソルテーマ - ArchWiki](https://wiki.archlinux.jp/index.php/%E3%82%AB%E3%83%BC%E3%82%BD%E3%83%AB%E3%83%86%E3%83%BC%E3%83%9E)
+を参考にしてカーソルを適当に設定してみる。
+
+~~~shell
+ # pkgin in xcursor    (をしたけどこれが必要かは不明)
+ # pkgin in xcursor-themes
+ # ln -s /usr/pkg/share/icons /usr/share/icons
+ # cd /usr/share/icons
+ # mkdir default
+ # cd default
+ # printf "[icon theme]\nInherits=whiteglass\n" > index.theme
+~~~
+これでカーソルが変わった。カーソルテーマはどんなのがいいかまた探してみることにする。
