@@ -67,3 +67,5 @@ set backspace=eol
  # printf "[icon theme]\nInherits=whiteglass\n" > index.theme
 ~~~
 これでカーソルが変わった。カーソルテーマはどんなのがいいかまた探してみることにする。
+
+再現テストをしてみたがテーマの変更が反映されてはいないみたいだ。ln -s が聞いてるだけなのかしらん。
