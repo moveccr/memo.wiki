@@ -3,3 +3,4 @@
 * [LUNA68K のメモ](luna68k)
 * [LUNA のビデオ関係のメモ](luna_video)
 * [LUNA の RTC 調査メモ](luna_rtc)
+* [LUNA の SIO CR0 調査メモ](luna_sio_cr0)
