@@ -4,3 +4,4 @@
 * [LUNA のビデオ関係のメモ](luna_video)
 * [LUNA の RTC 調査メモ](luna_rtc)
 * [LUNA の SIO CR0 調査メモ](luna_sio_cr0)
+* [LUNA とかで使えそうな Sync On Green モニタのメモ](sync_on_green)
