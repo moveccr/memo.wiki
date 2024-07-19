@@ -43,6 +43,20 @@ set backspace=eol
 ### コンソールに降りる
 * ログイン画面で `CTRL+R` を連打する。
 
+### xdm 終了してコンソールに降りたら画面の背景色が赤っぽくなる現象を回避する
+
+xdm を終了するとなぜか画面の背景色が黒ではなく #570000 になる。
+
+workaround として、VESA モードにしたら現象は発生しない。
+副作用としてコンソールフォントが変わる。
+
+`/boot.cfg`
+
+```
+-menu=Boot normally:rndseed /var/db/entropy-file;boot
++menu=Boot normally:vesa on;rndseed /var/db/entropy-file;boot
+```
+
 ### 画面の設定
 
 デフォルトでもうまく動くけど何故か描画がとても重たい(nono のスケジューラを表示させると X だけで 50% 消費する)ので変更してみる。
