@@ -50,8 +50,11 @@ _タレコミ歓迎_
 
 | Maker | Model    |  reported by |
 |-|-|-|
-| ASUS  | PB278QR  | @moveccr  |
-| EIZO  | S1703-AT | @tsutsuii |
+| ASUS  | PB278QR   | @moveccr  |
+| EIZO  | S1703-AT  | @tsutsuii |
+| EIZO  | L461,L465 | @tsutsuii |
+| EIZO  | S1910     | @tsutsuii |
+| MITSUBISHI | RDT233WX | @tsutsuii | LUNA の SoG は NG
 
 ### マニュアルに同期信号の記載がないもの
 
