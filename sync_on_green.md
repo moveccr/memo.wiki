@@ -8,11 +8,12 @@ _タレコミ歓迎_
 
 | Maker | Model    |  reported by | remarks |
 |-|-|-|-|
-| ASUS  | VH222H   | @moveccr  | 緑がかる
-| DELL  | P2314H   | @tsutsuii |
-| EIZO  | S1703-T  | @tsutsuii |
-| SHARP | LL-172G  | @ao-kenji |
-| SHARP | LL-173A  | @ao-kenji |
+| ASUS    | VH222H       | @moveccr  | 緑がかる
+| DELL    | P2314H       | @tsutsuii |
+| DELL    | E2318H       | @tsutsuii, @ao_kenji | X の背景格子でモアレ縞
+| EIZO    | S1703-T      | @tsutsuii |
+| SHARP   | LL-172G      | @ao-kenji |
+| SHARP   | LL-173A      | @ao-kenji |
 
 ### マニュアルに記載があるので試してみたいもの一覧
 
@@ -25,7 +26,6 @@ _タレコミ歓迎_
 | DELL    | E2222HS      | @tsutsuii |
 | DELL    | E2423H       | @tsutsuii |
 | DELL    | E2424HS      | @tsutsuii |
-| DELL    | E2318H       | @tsutsuii |
 | DELL    | E2010H,E2210H,E2310H      | @tsutsuii |
 | DELL    | E2211H,E2311H      | @tsutsuii |
 | DELL    | E1914H,E2014H      | @tsutsuii |
@@ -55,6 +55,7 @@ _タレコミ歓迎_
 | EIZO  | L461,L465 | @tsutsuii |
 | EIZO  | S1910     | @tsutsuii |
 | MITSUBISHI | RDT233WX | @tsutsuii | LUNA の SoG は NG
+| Amazon | Amazon basic のやつ | @tsutsuii |
 
 ### マニュアルに同期信号の記載がないもの
 
