@@ -55,7 +55,7 @@ _タレコミ歓迎_
 | EIZO  | L461,L465 | @tsutsuii |
 | EIZO  | S1910     | @tsutsuii |
 | MITSUBISHI | RDT233WX | @tsutsuii | LUNA の SoG は NG
-| Amazon | Amazon basic のやつ | @tsutsuii |
+| AMAZON | C24M2020DJP(Amazon basic のやつ) | @tsutsuii |
 
 ### マニュアルに同期信号の記載がないもの
 
