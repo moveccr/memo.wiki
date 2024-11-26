@@ -5,3 +5,4 @@
 * [LUNA の RTC 調査メモ](luna_rtc)
 * [LUNA の SIO CR0 調査メモ](luna_sio_cr0)
 * [LUNA とかで使えそうな Sync On Green モニタのメモ](sync_on_green)
+* [HD647180X マニュアル正誤表](errata_HD647180X)
